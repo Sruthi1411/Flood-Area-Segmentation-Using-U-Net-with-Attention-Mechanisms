@@ -4,7 +4,7 @@
 
 ### Deep Learning-Based Flood Region Detection and Segmentation
 
-> 📄 For a detailed explanation of the workflow, architecture, implementation, and results, please refer to the project report included in this repository.
+
 
 </div>
 

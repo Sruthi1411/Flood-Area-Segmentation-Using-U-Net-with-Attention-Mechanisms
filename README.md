@@ -56,11 +56,13 @@ The project uses:
 ```text
 Input Image
      ↓
-Encoder
+Encoder Blocks
      ↓
-Attention U-Net
+Bottleneck Layer
      ↓
-Decoder
+Attention Gates + Skip Connections
+     ↓
+Decoder Blocks
      ↓
 Flood Segmentation Mask
 ```
